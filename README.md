@@ -1,8 +1,12 @@
 ## About Me
 
-.NET Engineer by day, Rust Enthusiast by night
+Software Architect by day, Rust enthusiast by night
 
 Passionate about architecture, software, cloud, devops, and open source
+
+## Studio
+
+Building [Wilding Studios](https://github.com/wildingstudios)
 
 ## Setup
 
@@ -10,7 +14,7 @@ OS: [NixOS](https://nixos.org) btw 😉 | [Config](https://github.com/mbwilding/
 
 Editor: [Neovim](https://neovim.io) | [Config](https://github.com/mbwilding/nix/tree/main/modules/features/applications/neovim%20%5Bn%5D)
 
-Keyboard: [Dygma Defy](https://dygma.com/pages/defy) | [Dvorak](https://en.wikipedia.org/wiki/Dvorak_keyboard_layout)
+Keyboard: [Dygma Defy](https://dygma.com/pages/defy) | [Dvorak](https://en.wikipedia.org/wiki/Dvorak_keyboard_layout) | [KeyHoarder](https://github.com/wildingstudios/KeyHoarder)
 
 ## Statistics
 
